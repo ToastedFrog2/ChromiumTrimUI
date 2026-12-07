@@ -5,4 +5,4 @@ To install, put the zip file in the Portmasters autoinstall folder (/Apps/Portma
 
 ## Support
 
-If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
+❤️ If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
